@@ -12,6 +12,7 @@
 6) year and term to int
 7) Toast was missing makeText with input
 8) fixed year logic and typo
+9) intent onClick method, was missing MainActivity front of this
 # PlanActivity
 1) list needs type -> added Loan
 2) typo in for loop -> "m" to "n"
