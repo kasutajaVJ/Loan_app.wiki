@@ -16,6 +16,7 @@
 # PlanActivity
 1) list needs type -> added Loan
 2) typo in for loop -> "m" to "n"
+3) set to grid a setAdapter
 # Loan
 1) made getInstance static
 2) added getters/setters
