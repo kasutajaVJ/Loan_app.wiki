@@ -10,3 +10,5 @@
 # PlanActivity
 1) list needs type -> added Loan
 2) typo in for loop -> "m" to "n"
+# Loan
+1) made getInstance static
