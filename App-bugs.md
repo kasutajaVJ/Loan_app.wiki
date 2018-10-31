@@ -1,6 +1,8 @@
 # activity_main.xml 
 1) linearlayout needs layout with to be defined
 2) typo in @string -> "s" 
+3) TableLayout height to wrap content
+4) LinearLayout height to wrap content
 # activity_plan.xml
 1) typo in tools.context -> "s"
 2) in GridView numColumns to 4
