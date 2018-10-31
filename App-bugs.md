@@ -3,6 +3,7 @@
 2) typo in @string -> "s" 
 # activity_plan.xml
 1) typo in tools.context -> "s"
+2) in GridView numColumns to 4
 # MainActivity
 1) editText was not linked to ids
 2) onClear method -> setTextTo to setText
