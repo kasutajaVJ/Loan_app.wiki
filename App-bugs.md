@@ -7,6 +7,11 @@
 1) editText was not linked to ids
 2) onClear method -> setTextTo to setText
 3) OnCalculate method year and term to int
+4) onClick getInstances had typo -> "s"
+5) made disable method
+6) year and term to int
+7) Toast was missing makeText with input
+8) fixed year logic and typo
 # PlanActivity
 1) list needs type -> added Loan
 2) typo in for loop -> "m" to "n"
