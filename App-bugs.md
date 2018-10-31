@@ -18,3 +18,6 @@
 2) typo in for loop -> "m" to "n"
 # Loan
 1) made getInstance static
+2) added getters/setters
+# AndroidManifest.xml
+1) add missing activity -> PlanActivity
