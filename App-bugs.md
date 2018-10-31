@@ -18,6 +18,7 @@
 9) intent onClick method, was missing MainActivity front of this
 10) fix rate logic and typo
 11) fix term logic and typo
+12) added made string values to toast
 # PlanActivity
 1) list needs type -> added Loan
 2) typo in for loop -> "m" to "n"
